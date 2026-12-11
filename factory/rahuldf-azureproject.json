@@ -1,0 +1,16 @@
+{
+	"name": "rahuldf-azureproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "58d06b21-e028-4635-99cb-cd622d33f085",
+		"tenantId": "ea87d64b-d969-4afc-9cbf-3be417c4e8a3"
+	}
+}
